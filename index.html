@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoDive - Secure & Intuitive Crypto Trading</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-cube"></i>
+                <span>CryptoDive</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trade">Trade</a></li>
+                <li><a href="#market">Market</a></li>
+                <li><a href="#learn">Learn</a></li>
+                <li><a href="support.html">Support</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn-signup">Sign Up</button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="crypto-icons">
+                <div class="crypto-icon btc"><i class="fab fa-bitcoin"></i></div>
+                <div class="crypto-icon eth"><i class="fab fa-ethereum"></i></div>
+                <div class="crypto-icon dot"><i class="fas fa-circle"></i></div>
+                <div class="crypto-icon dot2"><i class="fas fa-circle"></i></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1>Secure & Intuitive<br><span class="gradient-text">Crypto Trading</span></h1>
+            <p>Level up your crypto trading game with CryptoDive's secure, powerful, and simple to use platform designed to boost your crypto trading & performance.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary">Get Started</button>
+                <button class="btn-secondary">Start Trading</button>
+            </div>
+            <div class="trading-widget">
+                <div class="widget-tabs">
+                    <button class="tab active">Buy</button>
+                    <button class="tab">Sell</button>
+                </div>
+                <div class="widget-content">
+                    <div class="input-group">
+                        <select>
+                            <option>Ethereum</option>
+                            <option>Bitcoin</option>
+                            <option>Solana</option>
+                        </select>
+                        <input type="number" placeholder="0">
+                        <span class="currency">ETH</span>
+                    </div>
+                    <button class="btn-buy">Buy Order</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Market Section -->
+    <section class="market-section" id="market">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trade Crypto</h2>
+                <h3>Crypto Market Trade And Metrics</h3>
+            </div>
+            <div class="crypto-table">
+                <div class="crypto-row header">
+                    <div>Coin</div>
+                    <div>Change</div>
+                    <div>Price</div>
+                    <div>Chart</div>
+                    <div>Trade</div>
+                </div>
+                <div class="crypto-row">
+                    <div class="coin-info">
+                        <i class="fab fa-bitcoin"></i>
+                        <div>
+                            <span class="coin-name">Bitcoin</span>
+                            <span class="coin-symbol">BTC</span>
+                        </div>
+                    </div>
+                    <div class="change positive">+2.85%</div>
+                    <div class="price">$5,540.00</div>
+                    <div class="chart">
+                        <canvas class="mini-chart" width="60" height="30"></canvas>
+                    </div>
+                    <div><button class="btn-trade">Trade</button></div>
+                </div>
+                <div class="crypto-row">
+                    <div class="coin-info">
+                        <i class="fab fa-ethereum"></i>
+                        <div>
+                            <span class="coin-name">Ethereum</span>
+                            <span class="coin-symbol">ETH</span>
+                        </div>
+                    </div>
+                    <div class="change positive">+5.67%</div>
+                    <div class="price">$4,560.00</div>
+                    <div class="chart">
+                        <canvas class="mini-chart" width="60" height="30"></canvas>
+                    </div>
+                    <div><button class="btn-trade">Trade</button></div>
+                </div>
+                <div class="crypto-row">
+                    <div class="coin-info">
+                        <i class="fas fa-coins"></i>
+                        <div>
+                            <span class="coin-name">Solana</span>
+                            <span class="coin-symbol">SOL</span>
+                        </div>
+                    </div>
+                    <div class="change positive">+1.45%</div>
+                    <div class="price">$154.00</div>
+                    <div class="chart">
+                        <canvas class="mini-chart" width="60" height="30"></canvas>
+                    </div>
+                    <div><button class="btn-trade">Trade</button></div>
+                </div>
+                <div class="crypto-row">
+                    <div class="coin-info">
+                        <i class="fas fa-coins"></i>
+                        <div>
+                            <span class="coin-name">Dogecoin</span>
+                            <span class="coin-symbol">DOGE</span>
+                        </div>
+                    </div>
+                    <div class="change negative">-1.85%</div>
+                    <div class="price">$0.45</div>
+                    <div class="chart">
+                        <canvas class="mini-chart" width="60" height="30"></canvas>
+                    </div>
+                    <div><button class="btn-trade">Trade</button></div>
+                </div>
+            </div>
+            <button class="btn-view-more">View More Crypto</button>
+        </div>
+    </section>
+
+    <!-- Learn Section -->
+    <section class="learn-section" id="learn">
+        <div class="container">
+            <div class="section-header">
+                <h2>Learn Crypto</h2>
+                <h3>Let's Know How Crypto Works</h3>
+                <p>Learn crypto basics and advanced concepts with our comprehensive guides and tutorials at various levels to help you grow.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h4>Learn Crypto</h4>
+                    <p>Master cryptocurrency fundamentals with our comprehensive learning resources.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h4>Learn Earn</h4>
+                    <p>Earn rewards while learning about different cryptocurrencies and blockchain technology.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4>How to Trade</h4>
+                    <p>Discover trading strategies and technical analysis to make informed decisions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h4>Build Portfolio</h4>
+                    <p>Learn how to build and manage a diversified cryptocurrency portfolio.</p>
+                </div>
+            </div>
+
+            <div class="learning-modules">
+                <div class="module-card">
+                    <h4>Let's learn how crypto currencies works</h4>
+                    <p>Learn basic crypto and advance concept with our experience trainers and at various levels to crypto growth</p>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+                <div class="module-card">
+                    <h4>Let's learn how crypto currencies works</h4>
+                    <p>Learn basic crypto and advance concept with our experience trainers and at various levels to crypto growth</p>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+                <div class="module-card">
+                    <h4>Let's learn how crypto currencies works</h4>
+                    <p>Learn basic crypto and advance concept with our experience trainers and at various levels to crypto growth</p>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+                <div class="module-card">
+                    <h4>Let's learn how crypto currencies works</h4>
+                    <p>Learn basic crypto and advance concept with our experience trainers and at various levels to crypto growth</p>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+                <div class="module-card">
+                    <h4>Let's learn how crypto currencies works</h4>
+                    <p>Learn basic crypto and advance concept with our experience trainers and at various levels to crypto growth</p>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+                <div class="module-card">
+                    <h4>Let's learn how crypto currencies works</h4>
+                    <p>Learn basic crypto and advance concept with our experience trainers and at various levels to crypto growth</p>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>FAQs</h2>
+                <h3>Frequently Asked Questions</h3>
+                <p>Below are frequently asked questions and these help you in learning new tools and techniques</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-column">
+                    <div class="faq-item">
+                        <h4>What is cryptocurrency?</h4>
+                        <p>Cryptocurrency is a digital currency designed as cryptocurrency transactions and to check these transactions</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>What is a blockchain?</h4>
+                        <p>A blockchain is a distributed list that is linked between blockchain records and secured using cryptography</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>What is cryptocurrency wallet?</h4>
+                        <p>A cryptocurrency wallet is a digital tool that enables you to managing multiple buying selling and transfer of cryptocurrencies</p>
+                    </div>
+                </div>
+                <div class="faq-column">
+                    <div class="faq-item">
+                        <h4>How do I start investing in cryptocurrency?</h4>
+                        <p>To start investing in crypto, learn the basics, select a cryptocurrency, choose an exchange and start small then buy crypto investments</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>How do I store my cryptocurrency securely?</h4>
+                        <p>Store crypto securely in hardware wallets, use strong passwords, enable two-factor authentication, and keep backups of your wallet</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>What are the most popular cryptocurrencies?</h4>
+                        <p>Popular cryptocurrencies include Bitcoin, Ethereum, Binance, Tether, Solana and many others</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h3>Get It On The Crypto Action</h3>
+                <p>Want to stay ahead in crypto trading? Keep up with the latest news from the crypto world</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Email Address">
+                    <input type="text" placeholder="Your Name">
+                    <input type="text" placeholder="Your City">
+                    <button class="btn-subscribe">Send Message</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Quick Link</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#support">Customer Support</a></li>
+                        <li><a href="#delivery">Delivery Details</a></li>
+                        <li><a href="#terms">Terms & Conditions</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Others</h4>
+                    <ul>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#press">Press Room</a></li>
+                        <li><a href="#faq">FAQ Support</a></li>
+                        <li><a href="#size">Size Guide</a></li>
+                        <li><a href="#compare">Compare</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Download App</h4>
+                    <div class="app-downloads">
+                        <a href="#" class="app-link">
+                            <img src="https://via.placeholder.com/150x50/333/fff?text=App+Store" alt="App Store">
+                        </a>
+                        <a href="#" class="app-link">
+                            <img src="https://via.placeholder.com/150x50/333/fff?text=Google+Play" alt="Google Play">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                </div>
+                <p>&copy; 2024 CryptoDive. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
